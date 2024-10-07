@@ -55,7 +55,7 @@ The user can compare themselves to the comparable market on the application’s 
 - The page displays the percentage of salaries higher than theirs, in the comparable market.
 - The page displays the percentage of salaries lower than theirs, in the comparable market.
 
-# To be included in later versions:
+# To be included in later versions
 - Comparison with the whole market
 - OpenAI advice
 - Net/gross checkbox
@@ -69,7 +69,7 @@ The user can compare themselves to the comparable market on the application’s 
 - Usage metrics? It may already be covered by Google Analytics
 - History data - can use the same tables (user, salary, company), in addition to the `history` table - the other tables currently only have the latest data per user.
 
-# Ideas:
+# Ideas for future versions
 - Pension calculator - How much will your pension be?
 - Job search based on position, seniority and salary?
 - Choose how often you are reminded to update your data in Tabu, and through which channels. Saved query in BigQuery "2024-07-23 ponašanje korisnika ažuriranje"
