@@ -17,9 +17,9 @@ Individual users of Tabu are having troubles using the current system to see the
 
 The problems lie in Looker Studio, which has limited functionality and is not responsive, since it was never meant to be used for something like this.
 
-The goal of this project is to create a web application that can be accessed via Internet browsers on both widescreen displays and mobile devices.
+The goal of this project is to create a **web application** that can be accessed via Internet browsers on both widescreen displays and mobile devices.
 
-The term “application” is used to describe the resulting web pages - not necessarily a mobile application.
+The term **“application”** is used to describe the resulting web pages - not necessarily a mobile application.
 
 The main goal of the new application is increasing user experience. To achieve this, the application must be responsive and follow other industry standards.
 
