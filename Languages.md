@@ -1,0 +1,1 @@
+The application is available in one language: **English**.
