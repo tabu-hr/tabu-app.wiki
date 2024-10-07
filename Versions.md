@@ -54,3 +54,22 @@ The user can compare themselves to the comparable market on the application’s 
 - If the difference stated above is less than zero (0), the difference is written in red.
 - The page displays the percentage of salaries higher than theirs, in the comparable market.
 - The page displays the percentage of salaries lower than theirs, in the comparable market.
+
+# To be included in later versions:
+- Comparison with the whole market
+- OpenAI advice
+- Net/gross checkbox
+- Inflation
+- My profile
+- Additional position
+- Benefits - split into multiple versions?
+- Login with a non-Google account, create password, reset password.
+- Footer links: Tabu for businesses, Methodology, Feedback, Discord Community invite
+- Dark Mode
+- Usage metrics? It may already be covered by Google Analytics
+- History data - can use the same tables (user, salary, company), in addition to the `history` table - the other tables currently only have the latest data per user.
+
+# Ideas:
+- Pension calculator - How much will your pension be?
+- Job search based on position, seniority and salary?
+- Choose how often you are reminded to update your data in Tabu, and through which channels. Saved query in BigQuery "2024-07-23 ponašanje korisnika ažuriranje"
