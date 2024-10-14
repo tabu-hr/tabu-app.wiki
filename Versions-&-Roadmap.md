@@ -33,11 +33,11 @@ The user can filter the comparable data on the application’s main screen.
 
 Filter options:
 - The option to filter by `position` is limited by `position_group`. The user is not allowed to change the `position_group` within the application.
-- The option to filter by `position` is limited to two options: the user’s current position and the option _Other positions_. The option _Other positions_ retrieves the data for all users in the same `position_group`, but not the same `position`.
-- The option to filter by `seniority` is limited to Junior, Middle, and Senior.
-- The option to filter by `tech` is limited to all available technologies based on other filters.
-- The option to filter by `country_salary` lists all available countries, based on other filters.
-- The option to filter by `contract_type` lists all available contract types, based on other filters.
+- The option to filter by `position` is limited to two options: the user’s current position and the option _Other positions_. The option _Other positions_ retrieves the data for all users in the same `position_group`, but not the same `position`. The user can select both options.
+- The option to filter by `seniority` is limited to Junior, Middle, and Senior. The user can select multiple options.
+- The option to filter by `tech` is limited to all available technologies based on other filters. The user can select multiple options.
+- The option to filter by `country_salary` lists all available countries, based on other filters. The user can select multiple options.
+- The option to filter by `contract_type` lists all available contract types, based on other filters. The user can select multiple options.
 
 Default values:
 - The default value for the filter _Position_ is the same `position` as the user.
