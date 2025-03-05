@@ -4,7 +4,7 @@ The design is available in [Figma](https://www.figma.com/design/dubivDKLDftrJSTe
 
 The design specifies color palettes, typography, and border details.
 
-Matter Font is available in the code.
+Matter font is available in the code.
 - Listed below are the weights and fonts used.
 - Each weight has its own italic version.
 
