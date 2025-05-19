@@ -1,4 +1,7 @@
 # v0.4
+## v0.4.3
+- Fixed API error on init
+
 ## v0.4.2
 - Increased padding below footer to accommodate for cookie privacy button
 
